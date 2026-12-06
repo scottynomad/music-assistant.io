@@ -378,6 +378,14 @@ export const MUSIC_SOURCES: MusicSource[] = [
     categories: ["own-files"],
   },
   {
+    name: "KEXP",
+    slug: "music-providers/kexp",
+    icon: "/assets/icons/kexp-icon.svg",
+    // Live on KEXP records visiting bands playing in the studio, hence
+    // live-concerts. A Seattle FM station, tagged like NTS is tagged uk.
+    categories: ["radio", "podcasts", "live-concerts", "usa"],
+  },
+  {
     name: "KION Music",
     slug: "music-providers/kion-music",
     icon: "/assets/icons/kion-music-icon.svg",
